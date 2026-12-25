@@ -2,7 +2,7 @@
 
 Play the same song in sync on several phones, so a group can turn their phones into one big speaker.
 
-**Open the app:** https://tjab1.github.io/same-song/
+**Open the app:** https://tjab1.github.io/Same-song/
 
 It is a single web page. There is no server, account or app to install.
 
